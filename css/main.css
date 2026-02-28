@@ -1,0 +1,54 @@
+body {
+  background-color: #050505;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  position: sticky;
+}
+.nav-menu .main-logo-text h3 {
+  color: white;
+}
+.nav-menu .main-logo-text span {
+  color: rgb(255, 109, 187);
+}
+.nav-menu .nav-nextmain-text {
+  display: flex;
+  gap: 5px;
+}
+.nav-menu .nav-nextmain-text p {
+  color: white;
+}
+
+.hero {
+  margin-top: 310px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.hero h1 {
+  width: 250px;
+  color: white;
+  text-align: center;
+  margin: 0 auto;
+}
+.hero p {
+  color: white;
+  text-align: center;
+  width: 250px;
+}
+.hero button {
+  margin-top: 20px;
+  padding: 12px;
+  padding-left: 40px;
+  padding-right: 40px;
+  border-style: none;
+  background-color: rgb(245, 137, 194);
+  color: white;
+  border-radius: 20px;
+  font-size: 17px;
+  font-weight: bold;
+}

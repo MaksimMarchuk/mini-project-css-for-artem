@@ -1,0 +1,33 @@
+$neon-cyan: #00f3ff;
+$neon-pink: #ff0055;
+$bg-dark: #050505;
+
+
+.nav-menu{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    position: sticky;
+
+    .main-logo-text{
+
+
+        h3{
+            color: white;
+        }
+
+        span{
+            color: rgb(255, 109, 187);
+        }
+    }
+
+    .nav-nextmain-text{
+        display: flex;
+        gap: 5px;
+
+        p{
+            color: white;
+        }
+    }
+}
