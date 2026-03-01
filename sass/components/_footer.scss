@@ -1,0 +1,17 @@
+$neon-cyan: #00f3ff;
+$neon-pink: #ff0055;
+$bg-dark: #050505;
+
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    color: white;
+    box-shadow: 0 -0.2px 0 0 rgba(255, 255, 255, 0.3);
+
+    P{
+        font-size: 15px;
+    }
+}

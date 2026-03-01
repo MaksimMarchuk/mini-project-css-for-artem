@@ -8,21 +8,32 @@ $bg-dark: #050505;
 
 
 .hero {
-    margin-top: 310px;
+    padding-top: 310px;
+    padding-bottom: 400px;
     display:  flex;
     align-items: center;
     flex-direction: column;
+
+    background-image: radial-gradient(
+    circle at center, 
+    rgba(255, 255, 255, 0.08) 0%,
+    rgba(255, 255, 255, 0.03) 40%,
+    transparent 85% 
+    );
+
     h1{
-        width: 250px;
+        
         color: white;
         text-align: center;
-        margin: 0 auto;
+        
+        font-weight: bold;
     }
 
     p{
         color: white;
         text-align: center;
-        width: 250px;
+        
+        font-weight: bold;
     }
 
     button{
@@ -36,5 +47,374 @@ $bg-dark: #050505;
         border-radius: 20px;
         font-size: 17px;
         font-weight: bold;
+        text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+        box-shadow: 0 0 20px 5px rgba(230, 140, 255, 0.6);
+        cursor: pointer;
+        transition-duration: 0.7s;
+
+        &:hover{
+            box-shadow: 0 0 30px 10px rgba(230, 140, 255, 0.6);
+            transform: translateY(-10px);
+            background-color: rgb(247, 167, 209);
+            color: rgb(252, 252, 252);
+        }
+    }
+
+}
+
+.movies{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 80px;
+
+    h1{
+        color: white;
+        font-weight: bold;
+        margin: 0 auto;
+
+    }
+
+    .movies-first-card{
+
+        background-color: rgb(17, 17, 17);
+        border-radius: 15px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        transition-duration: 0.7s;
+
+        div{
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        img{
+            width: 90%;
+            border-radius: 15px;
+        }
+
+        p {
+            color: white;
+            padding-left: 20px;
+        }
+
+        h3 {
+            color: white;
+            font-weight: bold;
+            padding-left: 20px;
+        }
+
+        button{
+            width: 90%;
+            height: 37px;
+            border-style: none;
+            border-radius: 8px;
+            background-color: $bg-dark;
+            border: 1px solid white;
+            color: white;
+            margin-left: 20px;
+            cursor: pointer;
+            transition-duration: 0.5s;
+        }
+
+        &:hover {
+        background-color: rgb(43, 42, 42);
+        transform: translateY(-10px);
+
+            button {
+                background-color: white;
+                color: black;
+            }
+        }
+
+        button:hover{
+            background-color: rgb(165, 164, 164);
+            transform: translateY(-5px);
+        }
+    }
+
+
+
+    .movies-two-card{
+
+        background-color: rgb(17, 17, 17);
+        border-radius: 15px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        transition-duration: 0.7s;
+
+        div{
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+        img{
+            width: 90%;
+            border-radius: 15px;
+        }
+
+        p {
+            color: white;
+            padding-left: 20px;
+        }
+
+        h3 {
+            color: white;
+            font-weight: bold;
+            padding-left: 20px;
+        }
+
+        button{
+            width: 90%;
+            height: 37px;
+            border-style: none;
+            border-radius: 8px;
+            background-color: $bg-dark;
+            border: 1px solid white;
+            color: white;
+            margin-left: 20px;
+            transition-duration: 0.5s;
+            cursor: pointer;
+        }
+
+        &:hover {
+        background-color: rgb(43, 42, 42);
+        transform: translateY(-10px);
+
+            button {
+                background-color: white;
+                color: black;
+            }
+        }
+
+        button:hover{
+            background-color: rgb(165, 164, 164);
+            transform: translateY(-5px);
+        }
+    }
+
+    .movies-thre-card{
+
+        background-color: rgb(17, 17, 17);
+        border-radius: 15px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        transition-duration: 0.7s;
+
+        div{
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+
+
+        img{
+            width: 90%;
+            border-radius: 15px;
+        }
+
+        p {
+            color: white;
+            padding-left: 20px;
+        }
+
+        h3 {
+            color: white;
+            font-weight: bold;
+            padding-left: 20px;
+        }
+
+        button{
+            width: 90%;
+            height: 37px;
+            border-style: none;
+            border-radius: 8px;
+            background-color: $bg-dark;
+            border: 1px solid white;
+            color: white;
+            margin-left: 20px;
+            transition-duration: 0.5s;
+            cursor: pointer;
+        }
+
+        &:hover {
+        background-color: rgb(43, 42, 42);
+        transform: translateY(-10px);
+
+            button {
+                background-color: white;
+                color: black;
+            }
+        }
+
+        button:hover{
+            background-color: rgb(165, 164, 164);
+            transform: translateY(-5px);
+        }
+    }
+}
+
+
+ @media (min-width: 768px) {
+        
+    .movies-full-cards{
+        display: flex;
+        flex-direction: row;
+        gap: 30px;
+    }
+
+    .hero{
+
+        h1{
+            font-size: 60px;
+        }
+    }
+
+}
+
+.ticket{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 200px;
+    margin-bottom: 90px;
+
+    h2{
+        color: white;
+        width: 250px;
+        text-align: center;
+    }
+
+    .ticket-main-div{
+        box-shadow: 0 0 0 0.5px rgba(255, 255, 255, 0.3);
+        border-radius: 10px;
+        height: 600px;
+        width: 290px;
+        transition-duration: 0.7s;
+        margin-top: 40px;
+
+        &:hover{
+            transform: translateY(-10px);
+        }
+    }
+
+    p{
+        color: white;
+        padding-left: 30px;
+    }
+
+    h2{
+        color: white;
+    }
+
+    h3{
+        color: white;
+        padding-left: 30px;
+        font-weight: bold;
+        font-size: 25px;
+    }
+
+    h4{
+        color: white;
+        margin: 0 auto;
+    }
+
+    .mini-text-tiket-div{
+        display: flex;
+        padding-bottom: 20px;
+    }
+
+    .qr-code-div{
+        border-top: 1px dashed rgb(124, 124, 124);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+    .ticket-items-first{
+        width: 50px;
+        height: 50px;
+        background-color: $bg-dark;
+        border-radius: 100%;
+        position: relative;   
+        right: 25px;
+        top: 75px;
+    }
+
+    .ticket-items-two{
+        width: 50px;
+        height: 50px;
+        background-color: $bg-dark;
+        border-radius: 100%;
+        position: relative;   
+        left: 270px;
+        top: 25px;
+    }
+
+}
+
+@media (min-width: 768px) {
+
+    .ticket{
+
+        h2{
+            width: 100%;
+        }
+
+        .ticket-main-div{
+
+            width: 690px;
+            height: 250px;
+            display: flex;
+        }
+
+        .qr-code-div{
+            border-left: 1px dashed rgb(124, 124, 124);
+            border-top-style: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 193px;
+        }
+
+        .adaptive-ticket-text{
+            display: flex;
+            flex-direction: column;
+            padding-right: 60px;
+            padding-top: 30px;
+
+            p{
+                margin: 0;
+            }
+
+
+
+            h3{
+                font-size: 33px;
+            }
+        }
+
+        .ticket-items-first{
+            background-color: $bg-dark;
+            width: 40px;
+            height: 40px;
+            border-radius: 100%;
+            position: relative;
+            left: 20px;
+            top: 120px;
+        }
+
+        .ticket-items-two{
+            background-color: $bg-dark;
+            width: 40px;
+            height: 40px;
+            border-radius: 100%;
+            position: relative;
+            left: 20px;
+            top:-60px;
+        }
     }
 }

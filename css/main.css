@@ -1,44 +1,95 @@
 body {
   background-color: #050505;
+  font-family: "Inter", sans-serif;
+}
+
+p {
+  cursor: default;
+}
+
+h1 {
+  cursor: default;
+}
+
+h2 {
+  cursor: default;
+}
+
+h3 {
+  cursor: default;
+}
+
+h4 {
+  cursor: default;
 }
 
 .nav-menu {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between;
   gap: 5px;
-  position: sticky;
+  padding-top: 20px;
+  padding-bottom: 20px;
 }
 .nav-menu .main-logo-text h3 {
   color: white;
+  font-weight: bold;
+  margin: 0 auto;
 }
 .nav-menu .main-logo-text span {
-  color: rgb(255, 109, 187);
+  color: rgb(240, 146, 196);
+  font-weight: bold;
 }
 .nav-menu .nav-nextmain-text {
   display: flex;
   gap: 5px;
 }
-.nav-menu .nav-nextmain-text p {
+.nav-menu .nav-nextmain-text a {
   color: white;
+  cursor: pointer;
+  transition-duration: 0.7s;
+  text-decoration: none;
+}
+.nav-menu .nav-nextmain-text a:hover {
+  color: rgb(240, 146, 196);
+  transform: translateY(-2px);
 }
 
+header {
+  background-color: rgba(0, 0, 0, 0.8);
+  position: sticky;
+  top: 1px;
+}
+
+@media (min-width: 768px) {
+  .nav-menu {
+    padding-left: 10%;
+    padding-right: 10%;
+  }
+  .nav-menu h3 {
+    font-size: 25px;
+  }
+  .nav-menu .nav-nextmain-text {
+    gap: 17px;
+  }
+}
 .hero {
-  margin-top: 310px;
+  padding-top: 310px;
+  padding-bottom: 400px;
   display: flex;
   align-items: center;
   flex-direction: column;
+  background-image: radial-gradient(circle at center, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.03) 40%, transparent 85%);
 }
 .hero h1 {
-  width: 250px;
   color: white;
   text-align: center;
-  margin: 0 auto;
+  font-weight: bold;
 }
 .hero p {
   color: white;
   text-align: center;
-  width: 250px;
+  font-weight: bold;
 }
 .hero button {
   margin-top: 20px;
@@ -51,4 +102,312 @@ body {
   border-radius: 20px;
   font-size: 17px;
   font-weight: bold;
+  text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+  box-shadow: 0 0 20px 5px rgba(230, 140, 255, 0.6);
+  cursor: pointer;
+  transition-duration: 0.7s;
+}
+.hero button:hover {
+  box-shadow: 0 0 30px 10px rgba(230, 140, 255, 0.6);
+  transform: translateY(-10px);
+  background-color: rgb(247, 167, 209);
+  color: rgb(252, 252, 252);
+}
+
+.movies {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+}
+.movies h1 {
+  color: white;
+  font-weight: bold;
+  margin: 0 auto;
+}
+.movies .movies-first-card {
+  background-color: rgb(17, 17, 17);
+  border-radius: 15px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  transition-duration: 0.7s;
+}
+.movies .movies-first-card div {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.movies .movies-first-card img {
+  width: 90%;
+  border-radius: 15px;
+}
+.movies .movies-first-card p {
+  color: white;
+  padding-left: 20px;
+}
+.movies .movies-first-card h3 {
+  color: white;
+  font-weight: bold;
+  padding-left: 20px;
+}
+.movies .movies-first-card button {
+  width: 90%;
+  height: 37px;
+  border-style: none;
+  border-radius: 8px;
+  background-color: #050505;
+  border: 1px solid white;
+  color: white;
+  margin-left: 20px;
+  cursor: pointer;
+  transition-duration: 0.5s;
+}
+.movies .movies-first-card:hover {
+  background-color: rgb(43, 42, 42);
+  transform: translateY(-10px);
+}
+.movies .movies-first-card:hover button {
+  background-color: white;
+  color: black;
+}
+.movies .movies-first-card button:hover {
+  background-color: rgb(165, 164, 164);
+  transform: translateY(-5px);
+}
+.movies .movies-two-card {
+  background-color: rgb(17, 17, 17);
+  border-radius: 15px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  transition-duration: 0.7s;
+}
+.movies .movies-two-card div {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.movies .movies-two-card img {
+  width: 90%;
+  border-radius: 15px;
+}
+.movies .movies-two-card p {
+  color: white;
+  padding-left: 20px;
+}
+.movies .movies-two-card h3 {
+  color: white;
+  font-weight: bold;
+  padding-left: 20px;
+}
+.movies .movies-two-card button {
+  width: 90%;
+  height: 37px;
+  border-style: none;
+  border-radius: 8px;
+  background-color: #050505;
+  border: 1px solid white;
+  color: white;
+  margin-left: 20px;
+  transition-duration: 0.5s;
+  cursor: pointer;
+}
+.movies .movies-two-card:hover {
+  background-color: rgb(43, 42, 42);
+  transform: translateY(-10px);
+}
+.movies .movies-two-card:hover button {
+  background-color: white;
+  color: black;
+}
+.movies .movies-two-card button:hover {
+  background-color: rgb(165, 164, 164);
+  transform: translateY(-5px);
+}
+.movies .movies-thre-card {
+  background-color: rgb(17, 17, 17);
+  border-radius: 15px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  transition-duration: 0.7s;
+}
+.movies .movies-thre-card div {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.movies .movies-thre-card img {
+  width: 90%;
+  border-radius: 15px;
+}
+.movies .movies-thre-card p {
+  color: white;
+  padding-left: 20px;
+}
+.movies .movies-thre-card h3 {
+  color: white;
+  font-weight: bold;
+  padding-left: 20px;
+}
+.movies .movies-thre-card button {
+  width: 90%;
+  height: 37px;
+  border-style: none;
+  border-radius: 8px;
+  background-color: #050505;
+  border: 1px solid white;
+  color: white;
+  margin-left: 20px;
+  transition-duration: 0.5s;
+  cursor: pointer;
+}
+.movies .movies-thre-card:hover {
+  background-color: rgb(43, 42, 42);
+  transform: translateY(-10px);
+}
+.movies .movies-thre-card:hover button {
+  background-color: white;
+  color: black;
+}
+.movies .movies-thre-card button:hover {
+  background-color: rgb(165, 164, 164);
+  transform: translateY(-5px);
+}
+
+@media (min-width: 768px) {
+  .movies-full-cards {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+  }
+  .hero h1 {
+    font-size: 60px;
+  }
+}
+.ticket {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 200px;
+  margin-bottom: 90px;
+}
+.ticket h2 {
+  color: white;
+  width: 250px;
+  text-align: center;
+}
+.ticket .ticket-main-div {
+  box-shadow: 0 0 0 0.5px rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  height: 600px;
+  width: 290px;
+  transition-duration: 0.7s;
+  margin-top: 40px;
+}
+.ticket .ticket-main-div:hover {
+  transform: translateY(-10px);
+}
+.ticket p {
+  color: white;
+  padding-left: 30px;
+}
+.ticket h2 {
+  color: white;
+}
+.ticket h3 {
+  color: white;
+  padding-left: 30px;
+  font-weight: bold;
+  font-size: 25px;
+}
+.ticket h4 {
+  color: white;
+  margin: 0 auto;
+}
+.ticket .mini-text-tiket-div {
+  display: flex;
+  padding-bottom: 20px;
+}
+.ticket .qr-code-div {
+  border-top: 1px dashed rgb(124, 124, 124);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.ticket .ticket-items-first {
+  width: 50px;
+  height: 50px;
+  background-color: #050505;
+  border-radius: 100%;
+  position: relative;
+  right: 25px;
+  top: 75px;
+}
+.ticket .ticket-items-two {
+  width: 50px;
+  height: 50px;
+  background-color: #050505;
+  border-radius: 100%;
+  position: relative;
+  left: 270px;
+  top: 25px;
+}
+
+@media (min-width: 768px) {
+  .ticket h2 {
+    width: 100%;
+  }
+  .ticket .ticket-main-div {
+    width: 690px;
+    height: 250px;
+    display: flex;
+  }
+  .ticket .qr-code-div {
+    border-left: 1px dashed rgb(124, 124, 124);
+    border-top-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 193px;
+  }
+  .ticket .adaptive-ticket-text {
+    display: flex;
+    flex-direction: column;
+    padding-right: 60px;
+    padding-top: 30px;
+  }
+  .ticket .adaptive-ticket-text p {
+    margin: 0;
+  }
+  .ticket .adaptive-ticket-text h3 {
+    font-size: 33px;
+  }
+  .ticket .ticket-items-first {
+    background-color: #050505;
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+    position: relative;
+    left: 20px;
+    top: 120px;
+  }
+  .ticket .ticket-items-two {
+    background-color: #050505;
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+    position: relative;
+    left: 20px;
+    top: -60px;
+  }
+}
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+  color: white;
+  box-shadow: 0 -0.2px 0 0 rgba(255, 255, 255, 0.3);
+}
+footer P {
+  font-size: 15px;
 }
